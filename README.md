@@ -85,7 +85,7 @@
 - **[Gridfinity Layout Tool](https://gridfinitylayouttool.com/)** 🆓 🌐 🪄 — Plan a whole drawer and generate bins and baseplates in the browser; works offline once loaded. `STL · STEP · 3MF`
 - **[Tooltrace](https://www.tooltrace.ai/)** 💶 🌐 🪄 — Photograph tools on an A4/Letter sheet; AI traces the outlines and builds a Gridfinity insert or shadow-box foam layout. `STL · DXF · SVG`
 - **[GridFlock](https://github.com/yawkat/gridflock)** 🆓 🔓 — Splits large Gridfinity baseplates into puzzle-locking pieces that fit small print beds. `STL`
-- **[ShapeSlot](https://shapeslot.com/?from=toolbox)** 💶 🌐 🪄 — Turns a photo of your tools into a Gridfinity tray, and also makes baseplates cut to a drawer, divided bins and toolboxes. `STL · 3MF · STEP · DXF`
+- **[ShapeSlot](https://shapeslot.com/?from=toolbox)** 💶 🌐 🪄 — Trays made from photos of your tools: one from above gives each pocket its outline, and one from the side gives it a floor that follows the tool. Also toolboxes built around the tray, divided bins, and baseplates cut to your drawer. `STL · 3MF · STEP · DXF`
 
 ## 🏷️ Text, Tags & QR
 
