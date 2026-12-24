@@ -4,7 +4,7 @@
 
 🌐 **Browse with search and filters:** https://syntaxslicer.github.io/3d-print-toolbox/
 
-**136 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
+**137 tools** · Legend: 🆓 free · 💶 freemium/paid · 🔓 open source · 🌐 runs in browser · 🪄 no CAD needed · 🧑‍💻 needs coding · 🔑 login required
 
 ## Contents
 
@@ -85,6 +85,7 @@
 - **[Gridfinity Layout Tool](https://gridfinitylayouttool.com/)** 🆓 🌐 🪄 — Plan a whole drawer and generate bins and baseplates in the browser; works offline once loaded. `STL · STEP · 3MF`
 - **[Tooltrace](https://www.tooltrace.ai/)** 💶 🌐 🪄 — Photograph tools on an A4/Letter sheet; AI traces the outlines and builds a Gridfinity insert or shadow-box foam layout. `STL · DXF · SVG`
 - **[GridFlock](https://github.com/yawkat/gridflock)** 🆓 🔓 — Splits large Gridfinity baseplates into puzzle-locking pieces that fit small print beds. `STL`
+- **[ShapeSlot](https://shapeslot.com/?from=toolbox)** 💶 🌐 🪄 — Turns a photo of your tools into a Gridfinity tray, and also makes baseplates cut to a drawer, divided bins and toolboxes. `STL · 3MF · STEP · DXF`
 
 ## 🏷️ Text, Tags & QR
 
